@@ -1,0 +1,21 @@
+{
+  "name": "hello-node",
+  "version": "1.0.0",
+  "description": "Hello World for Windows, Linux and macOS (APKS lab 1, variant 3: JavaScript + npm scripts + Jest)",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/main.js",
+    "build": "node scripts/build.js",
+    "test": "jest",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Витрикуш Андріана Андріївна, КІ-409",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
